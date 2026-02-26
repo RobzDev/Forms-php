@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Completo HTML5</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2><i class="bi bi-ui-checks"></i> Registro de Datos Completo</h2>
+        
+        <form action="process.php" method="POST" enctype="multipart/form-data">
+            
+            <fieldset>
+                <legend><i class="bi bi-person-lines-fill"></i> Datos de Texto y Contacto</legend>
+                
+                <div class="control-group">
+                    <label for="texto"><i class="bi bi-person"></i> Texto (text):</label>
+                    <input type="text" id="texto" name="dato_texto" placeholder="Ej. Roberto" required>
+                </div>
+
+                <div class="control-group">
+                    <label for="email"><i class="bi bi-envelope-at"></i> Correo (email):</label>
+                    <input type="email" id="email" name="dato_email" placeholder="usuario@ejemplo.com">
+                </div>
+
+                <div class="control-group">
+                    <label for="password"><i class="bi bi-key"></i> Contraseña (password):</label>
+                    <input type="password" id="password" name="dato_password">
+                </div>
+
+                <div class="control-group">
+                    <label for="telefono"><i class="bi bi-telephone"></i> Teléfono (tel):</label>
+                    <input type="tel" id="telefono" name="dato_telefono" placeholder="+52 866 000 0000">
+                </div>
+
+                <div class="control-group">
+                    <label for="url"><i class="bi bi-link-45deg"></i> Sitio Web (url):</label>
+                    <input type="url" id="url" name="dato_url" placeholder="https://...">
+                </div>
+
+                <div class="control-group">
+                    <label for="busqueda"><i class="bi bi-search"></i> Búsqueda (search):</label>
+                    <input type="search" id="busqueda" name="dato_busqueda">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend><i class="bi bi-123"></i> Datos Numéricos y Rangos</legend>
+
+                <div class="control-group">
+                    <label for="numero"><i class="bi bi-hash"></i> Número (number):</label>
+                    <input type="number" id="numero" name="dato_numero" min="0" max="100">
+                </div>
+
+                <div class="control-group">
+                    <label for="rango"><i class="bi bi-sliders"></i> Rango (range):</label>
+                    <input type="range" id="rango" name="dato_rango" min="0" max="10" step="1">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend><i class="bi bi-calendar3"></i> Fechas y Tiempos</legend>
+
+                <div class="control-group">
+                    <label for="fecha"><i class="bi bi-calendar-date"></i> Fecha (date):</label>
+                    <input type="date" id="fecha" name="dato_fecha">
+                </div>
+
+                <div class="control-group">
+                    <label for="hora"><i class="bi bi-clock"></i> Hora (time):</label>
+                    <input type="time" id="hora" name="dato_hora">
+                </div>
+
+                <div class="control-group">
+                    <label for="fechahora"><i class="bi bi-calendar-event"></i> Fecha y Hora (datetime-local):</label>
+                    <input type="datetime-local" id="fechahora" name="dato_fechahora">
+                </div>
+
+                <div class="control-group">
+                    <label for="mes"><i class="bi bi-calendar-month"></i> Mes (month):</label>
+                    <input type="month" id="mes" name="dato_mes">
+                </div>
+
+                <div class="control-group">
+                    <label for="semana"><i class="bi bi-calendar-week"></i> Semana (week):</label>
+                    <input type="week" id="semana" name="dato_semana">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend><i class="bi bi-ui-radios"></i> Selección y Opciones</legend>
+
+                <div class="control-group">
+                    <label><i class="bi bi-check-circle"></i> Opciones Únicas (radio):</label>
+                    <div>
+                        <input type="radio" id="opcion1" name="dato_radio" value="Opción A">
+                        <label for="opcion1" class="inline">Opción A</label>
+                        <input type="radio" id="opcion2" name="dato_radio" value="Opción B">
+                        <label for="opcion2" class="inline">Opción B</label>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <label><i class="bi bi-check-square"></i> Opciones Múltiples (checkbox):</label>
+                    <div>
+                        <input type="checkbox" id="check1" name="dato_checkbox[]" value="Extra 1">
+                        <label for="check1" class="inline">Extra 1</label>
+                        <input type="checkbox" id="check2" name="dato_checkbox[]" value="Extra 2">
+                        <label for="check2" class="inline">Extra 2</label>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <label for="seleccion"><i class="bi bi-menu-button"></i> Lista Desplegable (select):</label>
+                    <select id="seleccion" name="dato_select">
+                        <option value="Valor 1">Opción 1</option>
+                        <option value="Valor 2">Opción 2</option>
+                        <option value="Valor 3">Opción 3</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend><i class="bi bi-file-earmark-plus"></i> Otros Controles</legend>
+
+                <div class="control-group">
+                    <label for="color"><i class="bi bi-palette"></i> Selector de Color (color):</label>
+                    <input type="color" id="color" name="dato_color">
+                </div>
+
+                <div class="control-group">
+                    <label for="archivo"><i class="bi bi-upload"></i> Subir Archivo (file):</label>
+                    <input type="file" id="archivo" name="dato_archivo">
+                </div>
+
+                <div class="control-group">
+                    <label for="comentarios"><i class="bi bi-chat-text"></i> Área de Texto (textarea):</label>
+                    <textarea id="comentarios" name="dato_textarea" rows="4"></textarea>
+                </div>
+                
+                <input type="hidden" name="dato_oculto" value="ID_SECRETO_12345">
+            </fieldset>
+
+            <div class="form-actions">
+                <button type="reset" class="btn btn-secondary"><i class="bi bi-arrow-counterclockwise"></i> Limpiar (reset)</button>
+                <button type="button" class="btn btn-info" onclick="alert('Botón genérico presionado')"><i class="bi bi-hand-index-thumb"></i> Botón (button)</button>
+                <button type="submit" class="btn btn-primary"><i class="bi bi-send"></i> Enviar Datos (submit)</button>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>

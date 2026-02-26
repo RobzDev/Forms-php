@@ -1,0 +1,124 @@
+/* 1. Variables de Raíz: Definición de la paleta de colores global */
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --info-color: #0dcaf0;
+    --bg-color: #f8f9fa;
+    --border-color: #dee2e6;
+    --text-color: #212529;
+    --focus-shadow: rgba(13, 110, 253, 0.25);
+}
+
+/* 2. Reseteo base y tipografía */
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    padding: 2rem;
+    margin: 0;
+}
+
+/* 3. Contenedor Principal (Modelo de Caja) */
+.form-container {
+    max-width: 800px;
+    margin: 0 auto; /* Centrado horizontal */
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+}
+
+/* 4. Agrupaciones lógicas (Fieldsets) */
+fieldset {
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    background-color: #fff;
+}
+
+legend {
+    font-weight: bold;
+    color: var(--primary-color);
+    padding: 0 10px;
+    font-size: 1.1rem;
+}
+
+/* 5. Diseño de cada fila del formulario */
+.control-group {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column; /* Apila el label sobre el input */
+}
+
+/* Alineación de iconos con el texto mediante Flexbox */
+label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Espacio exacto entre el icono <i class="..."> y el texto */
+}
+
+/* 6. Formato selectivo de Inputs */
+/* Aplicamos estilos a inputs de texto, excluyendo controles nativos especiales que se romperían */
+input:not([type="radio"]):not([type="checkbox"]):not([type="color"]):not([type="range"]):not([type="file"]),
+select,
+textarea {
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+/* Comportamiento al hacer clic o tabular hacia un campo (Focus) */
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px var(--focus-shadow);
+}
+
+/* Corrección para labels de radio y checkbox que deben ir al lado del control */
+.inline {
+    display: inline;
+    margin-right: 15px;
+    font-weight: normal;
+}
+
+/* 7. Botones de Acción */
+.form-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end; /* Empuja los botones a la derecha */
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.btn {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: opacity 0.2s;
+    color: white;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+.btn-primary { background-color: var(--primary-color); }
+.btn-secondary { background-color: var(--secondary-color); }
+.btn-info { background-color: var(--info-color); color: #000; }
